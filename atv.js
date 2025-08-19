@@ -160,3 +160,64 @@
     
 //carregar();
 
+// 17
+// async function carregar() {
+// await new Promise(resolve => setTimeout(resolve, 2000));
+// console.log("Carregou!");
+// }
+
+// carregar();
+
+// 18
+// Back-end é a parte de um sistema que o usuário não vê, responsável por processar as informações, regras e acessar o banco de dados. Ele garante que os dados cheguem corretamente ao front-end.
+// Exemplos de tecnologias
+// ex: Node.js, Python e Java.
+
+
+
+
+// 19 Comparação entre Server-side e Client-side
+
+// a) Onde roda o código:
+// - Server-side: roda no servidor
+// - Client-side: roda no navegador da pessoa
+
+// b) Linguagens usadas:
+// - Server-side: PHP, Python, Node.js
+// - Client-side: HTML, CSS, JavaScript
+
+// c) Vantagens:
+// - Server-side: mais seguro, pode usar banco de dados
+// - Client-side: carrega mais rápido, melhora a experiência
+
+// c) Desvantagens:
+// - Server-side: pode ser mais lento, depende do servidor
+// - Client-side: menos seguro, qualquer um pode ver o código
+// ```
+
+//20
+//Quando a gente entra num site, o navegador manda um pedido pra internet, esse pedido vai parar no servidor onde o site tá guardado. O servidor devolve os arquivos (tipo HTML, CSS, imagens) e o navegador organiza tudo e mostra a página pra gente.
+//(Usuário - Navegador - Servidor - Navegador - Página aparece ) //
+
+
+
+
+//21
+//node -v
+
+//22
+//O npm é o gerenciador de pacotes do Node.js. Ele serve pra instalar, atualizar e gerenciar bibliotecas e dependências que a gente usa nos projetos, facilitando o desenvolvimento.
+
+//23
+//Login e autenticação de usuário (verificar se o usuário e a senha estão corretos).
+//Armazenar e buscar dados no banco de dados (como posts, produtos, mensagens).
+//Processar pagamentos em compras online.
+
+//24
+//GET: usado para pegar informações do servidor (ex: carregar uma página ou lista de produtos).
+//POST: usado para enviar dados para o servidor (ex: cadastrar um usuário).
+//PUT: usado para atualizar informações já existentes no servidor (ex: editar o perfil).
+//DELETE: usado para apagar dados do servidor (ex: excluir uma conta).
+
+
+
